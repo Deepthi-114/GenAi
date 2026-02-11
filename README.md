@@ -2,7 +2,7 @@
 
 <h3>Live Demo</h3>
 <p>
-  👉 <a href="https://your-demo-link.com" target="_blank">
+  👉 <a href="https://drive.google.com/file/d/1S-2dMFRCFxAW4K0w57PCZrThe8te7KW-/view?usp=drivesdk" target="_blank">
       Live Demo Link (StyleSense)
      </a>
 </p>
