@@ -1,0 +1,8 @@
+
+{
+  "name": "StyleAI - Your Intelligent Fashion Stylist",
+  "description": "A high-end personal styling platform that uses AI to analyze skin tone and provide personalized fashion recommendations, color palettes, and curated shopping links.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
